@@ -5,6 +5,7 @@ import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { digest, read, json, write, writeJson, requireThat as check, files, hashes } from "../../../lib/artifacts.mjs";
+import { checkProviderBinding } from "../../../lib/provider.mjs";
 
 const skill = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const phases = ["discovery", "challenge", "verification"];
@@ -63,14 +64,7 @@ function results(prior) {
     .map((a) => ({ attempt: a, response: accepted(a) }));
 }
 
-const providerHarnesses = new Map([["anthropic", "claude-code"], ["openai", "codex"]]);
-
-export function checkProviderBinding(binding) {
-  check(providerHarnesses.has(binding.provider) &&
-    providerHarnesses.get(binding.provider) === binding.harness, "Invalid Claude/Codex binding");
-  check(typeof binding.model === "string" && /^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(binding.model),
-    "Set an explicit provider model ID");
-}
+export { checkProviderBinding };
 
 const standards = ["CODING_STANDARDS.md", "CONTRIBUTING.md"]
   .flatMap((name) => [name, `.github/${name}`, `docs/${name}`]);

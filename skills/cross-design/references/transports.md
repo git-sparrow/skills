@@ -17,6 +17,23 @@ attempt deadline, terminate descendants, await exit, and capture separate stdout
 If those guarantees are unavailable, report the transport limitation instead of starting
 an unbounded process. The artifact helper does not launch or kill processes.
 
+For a Claude Code or Codex expert, use the bundled runner instead of building a supervisor.
+Run it once per prepared attempt, as a foreground command:
+
+```sh
+node <skill>/scripts/provider.mjs <run> <attempt-id>
+```
+
+Bind the expert as `{"provider": "anthropic", "harness": "claude-code"}` or
+`{"provider": "openai", "harness": "codex"}` with an explicit model ID; a Codex binding may
+add `"effort"` (`low` to `max`). The runner claims the attempt and sends the request with the
+snapshot inline, since the CLIs run without file or shell tools. It supervises the CLI's
+process group to the attempt deadline (TERM, then KILL), and it keeps `provider.stdout`,
+`provider.stderr` and `transport.json` in the attempt directory. Then it records the response,
+or records a failure: retryable after a clean CLI failure, final after unknown termination
+or an invalid response. It shares the supervisor and CLI flags with cross-review
+(`lib/provider.mjs`), so cross-review's notes on coordinators inside a sandbox apply here too.
+
 Use a private scratch working directory and the least tool access that can read the
 supplied snapshot. Disable unrelated plugins, MCP services and hooks using the installed
 harness's supported controls. Verify the effective configuration; a model flag does not
