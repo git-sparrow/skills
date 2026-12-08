@@ -44,6 +44,8 @@ marketplace source (Claude Code).
   [`skills/craft-skill/references/credits.md`](skills/craft-skill/references/credits.md),
   the terms are in [`GLOSSARY.md`](GLOSSARY.md).
 - `lib/artifacts.mjs`: shared filesystem/hash primitives for cross-design and cross-review.
+  `lib/provider.mjs`: the Claude Code and Codex command, result extraction and process-group
+  supervisor that both skills' `provider.mjs` runners use.
   Install the whole plugin; individual skill-directory symlinks into a complete checkout
   work, but copying a skill folder without `lib/` does not.
 - `skills/<name>/scripts/`: optional helpers and their tests.
