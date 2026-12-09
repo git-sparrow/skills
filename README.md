@@ -15,6 +15,7 @@ start on their own when the task fits.
 | `cross-review` | *auto*. Run on a committed change or PR: Claude Code and Codex review it separately, and you get evidence-checked findings. Review-only unless you allow repairs. |
 | `craft-skill` | Give it links to skills you like, or a problem that keeps repeating. It interviews you, credits the sources, tests the new skill and opens a PR. |
 | `bratan` | When the last answer did not land. It says it again in plain English, point first. |
+| `wrap-up` | Before you leave a session. It says whether closing loses anything, then on your OK files issues and learnings, cleans up and hands off. |
 
 ## Install
 
