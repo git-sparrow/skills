@@ -1,10 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.2.4 (2026-12-09)
 
 - `wrap-up`: new skill. Before you leave a session it gives a CAN CLOSE or KEEP OPEN
   verdict with a numbered to-do list, then on your OK commits lost work, files learnings
-  and issues in the repo each belongs to, cleans up and offers a handoff.
+  and issues in the repo each belongs to, cleans up and offers a handoff (#47).
+- `cross-design`: a Claude Code and Codex runner (`scripts/provider.mjs`) that supervises
+  each attempt to its deadline; the shared provider code moves to `lib/provider.mjs`,
+  which `cross-review` re-exports (#45).
 
 ## 0.2.3 (2026-11-27)
 

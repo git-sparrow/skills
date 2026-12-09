@@ -6,7 +6,7 @@
     {
       "name": "skills",
       "source": "./",
-      "description": "Personal agent skills: adopting technology from fresh facts, trimming redundant prose, consulting independent models on design decisions, bounded code review, crafting new skills, and plain restatements."
+      "description": "Personal agent skills: adopting technology from fresh facts, trimming redundant prose, consulting independent models on design decisions, bounded code review, crafting new skills, plain restatements, and end-of-session wrap-ups."
     }
   ]
 }

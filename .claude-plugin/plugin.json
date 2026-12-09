@@ -1,7 +1,7 @@
 {
   "name": "skills",
-  "version": "0.2.3",
-  "description": "Personal agent skills: adopting technology from fresh facts, trimming redundant prose, consulting independent models on design decisions, bounded code review, crafting new skills, and plain restatements.",
+  "version": "0.2.4",
+  "description": "Personal agent skills: adopting technology from fresh facts, trimming redundant prose, consulting independent models on design decisions, bounded code review, crafting new skills, plain restatements, and end-of-session wrap-ups.",
   "author": {
     "name": "git-sparrow",
     "url": "https://github.com/git-sparrow"
