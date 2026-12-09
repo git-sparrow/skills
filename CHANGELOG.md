@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- `wrap-up`: new skill. Before you leave a session it gives a CAN CLOSE or KEEP OPEN
+  verdict with a numbered to-do list, then on your OK commits lost work, files learnings
+  and issues in the repo each belongs to, cleans up and offers a handoff.
+
 ## 0.2.3 (2026-11-27)
 
 - `cross-review`: `init` refuses a source directory that lacks a repo file `contract.md`
