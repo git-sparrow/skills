@@ -1,6 +1,6 @@
 # Expo / React Native
 
-Lessons from [Kavtsya](https://github.com/git-sparrow/kavtsya) (Expo SDK 56–57, pnpm 11,
+Lessons from [Kavtsya](https://kavtsya.com/) (Expo SDK 56–57, pnpm 11,
 2026-07 to 2026-10). Version numbers here are history; look up the current ones.
 
 ## Where versions come from
